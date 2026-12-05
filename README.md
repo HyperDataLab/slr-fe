@@ -74,3 +74,10 @@ npm run build
 # License Notice
 This project is developed as part of a FPT University Final Capstone Graduation Project.
 All rights reserved to authors and contributors. Redistribution or reuse should follow academic ethics.
+
+## Deploy to Cloudflare Workers
+
+`slr.hyperdatalab.org` is served as Cloudflare Workers static assets (Worker `hyperdatalab-slr`, config in `wrangler.jsonc`, SPA fallback via `not_found_handling`). Public build values live in `.env.production`.
+
+- `npm run deploy`: build and deploy (`npx wrangler login` first).
+- `npm run preview`: build and serve locally with Wrangler.

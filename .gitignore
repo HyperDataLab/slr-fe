@@ -59,3 +59,6 @@ bun.lockb
 AGENTS.md
 .github/skills/
 .fk-skills/
+# Wrangler local state
+.wrangler/
+.dev.vars
